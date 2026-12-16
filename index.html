@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>up主工具箱 · 使用指南与演示</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="在 Chrome 中分开查看 B 站与抖音的播放、在线人数和粉丝变化。观看 40 秒演示，了解连接、提醒与数据管理。">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#0e141d;color:#eff6ff;font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;scroll-padding-top:22px}body{margin:0}main,nav,footer{width:min(1080px,90%);margin:auto}
+nav,footer,nav a:first-child{display:flex;align-items:center;gap:24px}nav{padding:22px 0}nav a:first-child{margin-right:auto;gap:9px;color:white;font-weight:700;font-size:20px}a{color:#62ebcf;text-decoration:none}a:hover{text-decoration:underline}nav a:not(:first-child){color:#c1d1df;font-size:15px}
+header{overflow:hidden;border-radius:20px;border:1px solid #263843;background:#101b24}header img,video,details img{display:block;width:100%;height:auto}
+h1,h2{font-size:clamp(26px,3vw,37px);line-height:1.25;margin:0 0 18px;letter-spacing:-.03em}p{margin:0;color:#b4c4d5}
+section{padding:52px 0;border-bottom:1px solid #253240}.pair{display:grid;grid-template-columns:1fr 1.35fr;align-items:center;gap:5%}video,details img{border-radius:12px;border:1px solid #2e3d47}.step{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}b{display:block;color:#62ebcf;margin:8px 0;font-size:19px}details{border-top:1px solid #263440;padding:14px 0}details p{padding:7px 0 20px}summary{cursor:pointer;font-size:18px}footer{padding:30px 0 46px;flex-wrap:wrap;font-size:14px}footer p{margin-right:auto}
+@media(max-width:720px){.pair,.step{grid-template-columns:1fr;gap:18px}section{padding:30px 0}nav,footer{gap:14px}nav a:first-child{font-size:17px}nav a:not(:first-child){font-size:14px}footer p{width:100%}nav img{width:27px}header{border-radius:10px}}
+</style></head><body>
+<nav><a href="./"><img src="icon.png" width="36" alt="">up主工具箱</a><a href="#guide">使用指南</a><a href="privacy.html">隐私政策</a></nav>
+<main><header><img src="1.jpg" width="1280" height="800" alt="示例面板显示 B 站 248 人正在看，B 站减少 1 名粉丝，抖音增加 3 名粉丝"></header>
+<section class="pair"><div><h1>40 秒看懂怎么用</h1><p>在 Chrome 工具栏点开图标，就能看到最新作品的表现。换一条视频、看七天趋势，或者在在线人数达到目标时收到通知。</p><br><a href="#guide">查看首次使用步骤 ↓</a></div><video controls playsinline preload="none" poster="cover.jpg" width="1280" height="720" aria-label="中文演示，画面为示例数据，只有配乐，无旁白" src="demo.mp4"></video></section>
+<section id="guide"><h2>第一次打开</h2><div class="step"><div><b>01　固定到工具栏</b><p>安装后，点击 Chrome 右上角的扩展程序图标，在 up主工具箱 旁点击图钉。打开面板，进入“连接与隐私”。</p></div><div><b>02　选择一个平台</b><p>点击“同意并连接”。如果提示未登录，请在对应平台的官方页面登录，再点“已登录，重新读取”。两个平台可分别连接。</p></div><div><b>03　下次打开看变化</b><p>首次读取会记录起点。再次打开时，分别查看 B 站和抖音的涨跌。想持续关注某条作品，可以为它标星。</p></div></div></section>
+<section><h2>常见问题</h2>
+<details><summary>为什么没有安装前的趋势？</summary><p>趋势从首次有效采样开始。至少积累两个采样点后，再到“趋势与对比”查看变化。需要复盘时可以导出 Excel 表格。</p><img loading="lazy" src="2.jpg" alt="趋势与对比示例"></details>
+<details><summary>如何设置在线人数、涨粉或掉粉提醒？</summary><p>在“提醒与图标”中分别设置阈值，允许桌面通知。需要持续监测时请手动开启定时刷新。设备休眠、浏览器关闭或登录失效会影响提醒。</p><img loading="lazy" src="3.jpg" alt="分平台阈值设置示例"></details>
+<details><summary>遇到登录验证或读取暂停怎么办？</summary><p>请在平台官方页面确认登录状态，并按平台要求完成验证。遇到访问限制时请停止刷新，等待平台恢复。平台可能调整接口或限制访问，工具不保证账号不会受限。</p><img loading="lazy" src="4.jpg" alt="连接与隐私示例"></details>
+<details><summary>怎么删除记录？</summary><p>在“连接与隐私”中断开单个平台即可清除对应记录。扩展直接向已连接平台查询统计，本机记录不会发给开发者。导出的表格需自行删除。<a href="privacy.html">阅读隐私政策</a></p></details>
+</section><section id="help"><h2>反馈问题</h2><p>可在 <a href="https://github.com/jiazehua/up-toolbox/issues">GitHub 反馈区</a> 提交问题。请附上扩展版本、操作步骤和错误提示。反馈区公开可见，请勿提交账号、登录凭据、验证码或未打码截图。</p></section></main>
+<footer><p>up主工具箱　1.2.0　独立开发，与哔哩哔哩和抖音无官方隶属关系。</p><a href="privacy.html">隐私政策</a><a href="#help">问题反馈</a></footer></body></html>
